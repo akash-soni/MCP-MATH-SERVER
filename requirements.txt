@@ -1,0 +1,9 @@
+fastmcp
+fastapi
+pydantic
+aiosqlite
+langchain_mcp_adapters
+langchain
+langchain_openai
+langgraph
+mcp
